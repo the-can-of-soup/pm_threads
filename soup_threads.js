@@ -1072,7 +1072,9 @@
           },
 
           blockPadding: {
-            internal: {}, // Key 0 in `internal` means field
+            internal: { // Key 0 in `internal` means field
+              0: 4 * BlockSvg.GRID_UNIT,
+            },
             external: {},
           },
 
