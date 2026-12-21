@@ -1045,12 +1045,14 @@
       // const threadScaledShapeEdges = SoupThreadsUtil.generateCustomShapeEdges('m 16 0 h 16 l 0 0 h 12 h 6 c 0.5 0 1 0.5 1 1 v 4 c 0 0.5 -0.5 1 -1 1 h -2 v 1.5 h 1 c 0.5 0 1 0.5 1 1 c 0.5 0 -10.5 0 0 0 v 5.5 c 1 0 1 -0.5 2 -0.5 c 2 0 2 1 4 1 c 1 0 1 -0.5 2 -0.5 v 4 c -1 0 -1 0.5 -2 0.5 c -1.9 0 -2 -1 -4 -1 c -1 0 -1 0.5 -2 0.5 c 0.5 0 -10.5 0 0 0 v 5.5 c 0 0.5 -0.5 1 -1 1 h -1 v 1.5 h 2 c 0.5 0 1 0.5 1 1 v 4 c 0 0.5 -0.5 1 -1 1 h -6 h -12 l 0 0 h -16 l 0 0 h -12 h -6 c -0.5 0 -1 -0.5 -1 -1 v -4 c 0 -0.5 0.5 -1 1 -1 h 2 v -1.5 h -1 c -0.5 0 -1 -0.5 -1 -1 c 1 0 -17 0 0 0 v -15 c 0 -0.5 0.5 -1 1 -1 h 1 v -1.5 h -2 c -0.5 0 -1 -0.5 -1 -1 v -4 c 0 -0.5 0.5 -1 1 -1 h 6 h 12 l 0 0 z');
       // const threadScaledShapeEdges = SoupThreadsUtil.generateCustomShapeEdges('m 16 0 h 16 l 0 0 h 10 h 6 c 0.5 0 1 0.5 1 1 v 4 c 0 0.5 -0.5 1 -1 1 h -2 v 1.5 h 1 c 0.5 0 1 0.5 1 1 c 0.5 0 -10.5 0 0 0 v 5.5 c 1 0 1 -0.5 2 -0.5 c 2 0 2 1 4 1 c 1 0 1 -0.5 2 -0.5 v 4 c -1 0 -1 0.5 -2 0.5 c -1.9 0 -2 -1 -4 -1 c -1 0 -1 0.5 -2 0.5 c 0.5 0 -10.5 0 0 0 v 5.5 c 0 0.5 -0.5 1 -1 1 h -1 v 1.5 h 2 c 0.5 0 1 0.5 1 1 v 4 c 0 0.5 -0.5 1 -1 1 h -6 h -10 l 0 0 h -16 l 0 0 h -10 h -6 c -0.5 0 -1 -0.5 -1 -1 v -4 c 0 -0.5 0.5 -1 1 -1 h 2 v -1.5 h -1 c -0.5 0 -1 -0.5 -1 -1 c 1 0 -17 0 0 0 v -15 c 0 -0.5 0.5 -1 1 -1 h 1 v -1.5 h -2 c -0.5 0 -1 -0.5 -1 -1 v -4 c 0 -0.5 0.5 -1 1 -1 h 6 h 10 l 0 0 z');
       // const threadScaledShapeEdges = SoupThreadsUtil.generateCustomShapeEdges('m 16 0 h 16 l 0 0 h 2 h 6 c 0.5 0 1 0.5 1 1 v 4 c 0 0.5 -0.5 1 -1 1 h -2 v 1.5 h 1 c 0.5 0 1 0.5 1 1 c 0.5 0 -10.5 0 0 0 v 5.5 c 1 0 1 -0.5 2 -0.5 c 2 0 2 1 4 1 c 1 0 1 -0.5 2 -0.5 v 4 c -1 0 -1 0.5 -2 0.5 c -1.9 0 -2 -1 -4 -1 c -1 0 -1 0.5 -2 0.5 c 0.5 0 -10.5 0 0 0 v 5.5 c 0 0.5 -0.5 1 -1 1 h -1 v 1.5 h 2 c 0.5 0 1 0.5 1 1 v 4 c 0 0.5 -0.5 1 -1 1 h -6 h -2 l 0 0 h -16 l 0 0 h -10 h -6 c -0.5 0 -1 -0.5 -1 -1 v -4 c 0 -0.5 0.5 -1 1 -1 h 2 v -1.5 h -1 c -0.5 0 -1 -0.5 -1 -1 c 1 0 -17 0 0 0 v -15 c 0 -0.5 0.5 -1 1 -1 h 1 v -1.5 h -2 c -0.5 0 -1 -0.5 -1 -1 v -4 c 0 -0.5 0.5 -1 1 -1 h 6 h 10 l 0 0 z');
-      const threadScaledShapeEdges = SoupThreadsUtil.generateCustomShapeEdges('m 4 0 l 0 0 h 10 h 6 c 0.5 0 1 0.5 1 1 v 4 c 0 0.5 -0.5 1 -1 1 h -2 v 1.5 h 1 c 0.5 0 1 0.5 1 1 c 0.5 0 -10.5 0 0 0 v 5.5 c 1 0 1 -0.5 2 -0.5 c 2 0 2 1 4 1 c 1 0 1 -0.5 2 -0.5 v 4 c -1 0 -1 0.5 -2 0.5 c -1.9 0 -2 -1 -4 -1 c -1 0 -1 0.5 -2 0.5 c 0.5 0 -10.5 0 0 0 v 5.5 c 0 0.5 -0.5 1 -1 1 h -1 v 1.5 h 2 c 0.5 0 1 0.5 1 1 v 4 c 0 0.5 -0.5 1 -1 1 h -6 h -10 l 0 0 z m -8 32 l 0 0 h -10 h -6 c -0.5 0 -1 -0.5 -1 -1 v -4 c 0 -0.5 0.5 -1 1 -1 h 2 v -1.5 h -1 c -0.5 0 -1 -0.5 -1 -1 c 1 0 -17 0 0 0 v -15 c 0 -0.5 0.5 -1 1 -1 h 1 v -1.5 h -2 c -0.5 0 -1 -0.5 -1 -1 v -4 c 0 -0.5 0.5 -1 1 -1 h 6 h 10 l 0 0 z');
+      // const threadScaledShapeEdges = SoupThreadsUtil.generateCustomShapeEdges('m 4 0 l 0 0 h 10 h 6 c 0.5 0 1 0.5 1 1 v 4 c 0 0.5 -0.5 1 -1 1 h -2 v 1.5 h 1 c 0.5 0 1 0.5 1 1 c 0.5 0 -10.5 0 0 0 v 5.5 c 1 0 1 -0.5 2 -0.5 c 2 0 2 1 4 1 c 1 0 1 -0.5 2 -0.5 v 4 c -1 0 -1 0.5 -2 0.5 c -1.9 0 -2 -1 -4 -1 c -1 0 -1 0.5 -2 0.5 c 0.5 0 -10.5 0 0 0 v 5.5 c 0 0.5 -0.5 1 -1 1 h -1 v 1.5 h 2 c 0.5 0 1 0.5 1 1 v 4 c 0 0.5 -0.5 1 -1 1 h -6 h -10 l 0 0 z m -8 32 l 0 0 h -10 h -6 c -0.5 0 -1 -0.5 -1 -1 v -4 c 0 -0.5 0.5 -1 1 -1 h 2 v -1.5 h -1 c -0.5 0 -1 -0.5 -1 -1 c 1 0 -17 0 0 0 v -15 c 0 -0.5 0.5 -1 1 -1 h 1 v -1.5 h -2 c -0.5 0 -1 -0.5 -1 -1 v -4 c 0 -0.5 0.5 -1 1 -1 h 6 h 10 l 0 0 z');
+      const threadScaledShapeEdges = SoupThreadsUtil.generateCustomShapeEdges('m 4 0 l 0 0 h 10 h 8 c 0.5 0 1 0.5 1 1 v 4 c 0 0.5 -0.5 1 -1 1 h -2 v 1.5 h 1 c 0.5 0 1 0.5 1 1 c 0.5 0 -10.5 0 0 0 v 5.5 c 1 0 1 -0.5 2 -0.5 c 2 0 2 1 4 1 c 1 0 1 -0.5 2 -0.5 v 4 c -1 0 -1 0.5 -2 0.5 c -1.9 0 -2 -1 -4 -1 c -1 0 -1 0.5 -2 0.5 c 0.5 0 -10.5 0 0 0 v 5.5 c 0 0.5 -0.5 1 -1 1 h -1 v 1.5 h 2 c 0.5 0 1 0.5 1 1 v 4 c 0 0.5 -0.5 1 -1 1 h -8 h -10 l 0 0 z m -8 32 l 0 0 h -10 h -8 c -0.5 0 -1 -0.5 -1 -1 v -4 c 0 -0.5 0.5 -1 1 -1 h 2 v -1.5 h -1 c -0.5 0 -1 -0.5 -1 -1 c 1 0 -17 0 0 0 v -15 c 0 -0.5 0.5 -1 1 -1 h 1 v -1.5 h -2 c -0.5 0 -1 -0.5 -1 -1 v -4 c 0 -0.5 0.5 -1 1 -1 h 8 h 10 l 0 0 z');
 
       // const threadUnscaledShapeEdges = SoupThreadsUtil.generateCustomShapeEdges('m 16 0 h 16 h 12 l 0 0 h 0 h 3 c 0.5 0 1 0.5 1 1 v 4 c 0 0.5 -0.5 1 -1 1 h -2 v 1.5 h 1 c 0.5 0 1 0.5 1 1 v 0 c 0.5 -10.5 0 0 0 0 v 5.5 h 0 c 1 0 1 -0.5 2 -0.5 c 2 0 2 1 4 1 c 1 0 1 -0.5 2 -0.5 v 4 c -1 0 -1 0.5 -2 0.5 c -1.9 0 -2 -1 -4 -1 c -1 0 -1 0.5 -2 0.5 v 0 c 0.5 -10.5 0 0 0 0 v 5.5 h 0 c 0 0.5 -0.5 1 -1 1 h -1 v 1.5 h 2 c 0.5 0 1 0.5 1 1 v 4 c 0 0.5 -0.5 1 -1 1 h -3 v 0 l 0 0 h -12 h -16 h -12 l 0 0 h 0 h -3 c -0.5 0 -1 -0.5 -1 -1 v -4 c 0 -0.5 0.5 -1 1 -1 h 2 v -1.5 h -1 c -0.5 0 -1 -0.5 -1 -1 v 0 c 1 -17 0 0 0 0 v -15 h 0 c 0 -0.5 0.5 -1 1 -1 h 1 v -1.5 h -2 c -0.5 0 -1 -0.5 -1 -1 v -4 c 0 -0.5 0.5 -1 1 -1 h 3 v 0 l 0 0 z');
       // const threadUnscaledShapeEdges = SoupThreadsUtil.generateCustomShapeEdges('m 16 0 h 16 h 12 l 0 0 h 0 h 9 c 1.5 0 3 1.5 3 3 v 12 c 0 1.5 -1.5 3 -3 3 h -6 v 4.5 h 3 c 1.5 0 3 1.5 3 3 v 0 c 0.5 -31.5 0 0 0 0 v 16.5 h 0 c 3 0 3 -1.5 6 -1.5 c 6 0 6 3 12 3 c 3 0 3 -1.5 6 -1.5 v 12 c -3 0 -3 1.5 -6 1.5 c -6 0 -6 -3 -12 -3 c -3 0 -3 1.5 -6 1.5 v 0 c 0.5 -31.5 0 0 0 0 v 16.5 h 0 c 0 1.5 -1.5 3 -3 3 h -3 v 4.5 h 6 c 1.5 0 3 1.5 3 3 v 12 c 0 1.5 -1.5 3 -3 3 h -9 v 0 l 0 0 h -12 h -16 h -12 l 0 0 h 0 h -9 c -1.5 0 -3 -1.5 -3 -3 v -12 c 0 -1.5 1.5 -3 3 -3 h 6 v -4.5 h -3 c -1.5 0 -3 -1.5 -3 -3 v 0 c 1 -51 0 0 0 0 v -45 h 0 c 0 -1.5 1.5 -3 3 -3 h 3 v -4.5 h -6 c -1.5 0 -3 -1.5 -3 -3 v -12 c 0 -1.5 1.5 -3 3 -3 h 9 v 0 l 0 0 z');
       // const threadUnscaledShapeEdges = SoupThreadsUtil.generateCustomShapeEdges('m 16 0 h 16 h 12 l 0 0 h 0 h 16 c 1.5 0 3 1.5 3 3 v 12 c 0 1.5 -1.5 3 -3 3 h -6 v 4.5 h 3 c 1.5 0 3 1.5 3 3 v 0 c 0.5 -31.5 0 0 0 0 v 16.5 h 0 c 3 0 3 -1.5 6 -1.5 c 6 0 6 3 12 3 c 3 0 3 -1.5 6 -1.5 v 12 c -3 0 -3 1.5 -6 1.5 c -6 0 -6 -3 -12 -3 c -3 0 -3 1.5 -6 1.5 v 0 c 0.5 -31.5 0 0 0 0 v 16.5 h 0 c 0 1.5 -1.5 3 -3 3 h -3 v 4.5 h 6 c 1.5 0 3 1.5 3 3 v 12 c 0 1.5 -1.5 3 -3 3 h -16 v 0 l 0 0 h -12 h -16 h -12 l 0 0 h 0 h -16 c -1.5 0 -3 -1.5 -3 -3 v -12 c 0 -1.5 1.5 -3 3 -3 h 6 v -4.5 h -3 c -1.5 0 -3 -1.5 -3 -3 v 0 c 1 -51 0 0 0 0 v -45 h 0 c 0 -1.5 1.5 -3 3 -3 h 3 v -4.5 h -6 c -1.5 0 -3 -1.5 -3 -3 v -12 c 0 -1.5 1.5 -3 3 -3 h 16 v 0 l 0 0 z');
-      const threadUnscaledShapeEdges = SoupThreadsUtil.generateCustomShapeEdges('m 4 0 l 0 0 h 0 h 16 c 1.5 0 3 1.5 3 3 v 12 c 0 1.5 -1.5 3 -3 3 h -6 v 4.5 h 3 c 1.5 0 3 1.5 3 3 v 0 c 0.5 -31.5 0 0 0 0 v 16.5 h 0 c 3 0 3 -1.5 6 -1.5 c 6 0 6 3 12 3 c 3 0 3 -1.5 6 -1.5 v 12 c -3 0 -3 1.5 -6 1.5 c -6 0 -6 -3 -12 -3 c -3 0 -3 1.5 -6 1.5 v 0 c 0.5 -31.5 0 0 0 0 v 16.5 h 0 c 0 1.5 -1.5 3 -3 3 h -3 v 4.5 h 6 c 1.5 0 3 1.5 3 3 v 12 c 0 1.5 -1.5 3 -3 3 h -16 v 0 l 0 0 z m -8 96 l 0 0 h 0 h -16 c -1.5 0 -3 -1.5 -3 -3 v -12 c 0 -1.5 1.5 -3 3 -3 h 6 v -4.5 h -3 c -1.5 0 -3 -1.5 -3 -3 v 0 c 1 -51 0 0 0 0 v -45 h 0 c 0 -1.5 1.5 -3 3 -3 h 3 v -4.5 h -6 c -1.5 0 -3 -1.5 -3 -3 v -12 c 0 -1.5 1.5 -3 3 -3 h 16 v 0 l 0 0 z');
+      // const threadUnscaledShapeEdges = SoupThreadsUtil.generateCustomShapeEdges('m 4 0 l 0 0 h 0 h 16 c 1.5 0 3 1.5 3 3 v 12 c 0 1.5 -1.5 3 -3 3 h -6 v 4.5 h 3 c 1.5 0 3 1.5 3 3 v 0 c 0.5 -31.5 0 0 0 0 v 16.5 h 0 c 3 0 3 -1.5 6 -1.5 c 6 0 6 3 12 3 c 3 0 3 -1.5 6 -1.5 v 12 c -3 0 -3 1.5 -6 1.5 c -6 0 -6 -3 -12 -3 c -3 0 -3 1.5 -6 1.5 v 0 c 0.5 -31.5 0 0 0 0 v 16.5 h 0 c 0 1.5 -1.5 3 -3 3 h -3 v 4.5 h 6 c 1.5 0 3 1.5 3 3 v 12 c 0 1.5 -1.5 3 -3 3 h -16 v 0 l 0 0 z m -8 96 l 0 0 h 0 h -16 c -1.5 0 -3 -1.5 -3 -3 v -12 c 0 -1.5 1.5 -3 3 -3 h 6 v -4.5 h -3 c -1.5 0 -3 -1.5 -3 -3 v 0 c 1 -51 0 0 0 0 v -45 h 0 c 0 -1.5 1.5 -3 3 -3 h 3 v -4.5 h -6 c -1.5 0 -3 -1.5 -3 -3 v -12 c 0 -1.5 1.5 -3 3 -3 h 16 v 0 l 0 0 z');
+      const threadUnscaledShapeEdges = SoupThreadsUtil.generateCustomShapeEdges('m 4 0 l 0 0 h 0 h 8 c 1.5 0 3 1.5 3 3 v 12 c 0 1.5 -1.5 3 -3 3 h -6 v 4.5 h 3 c 1.5 0 3 1.5 3 3 v 0 c 0.5 -31.5 0 0 0 0 v 16.5 h 0 c 3 0 3 -1.5 6 -1.5 c 6 0 6 3 12 3 c 3 0 3 -1.5 6 -1.5 v 12 c -3 0 -3 1.5 -6 1.5 c -6 0 -6 -3 -12 -3 c -3 0 -3 1.5 -6 1.5 v 0 c 0.5 -31.5 0 0 0 0 v 16.5 h 0 c 0 1.5 -1.5 3 -3 3 h -3 v 4.5 h 6 c 1.5 0 3 1.5 3 3 v 12 c 0 1.5 -1.5 3 -3 3 h -8 v 0 l 0 0 z m -8 96 l 0 0 h 0 h -8 c -1.5 0 -3 -1.5 -3 -3 v -12 c 0 -1.5 1.5 -3 3 -3 h 6 v -4.5 h -3 c -1.5 0 -3 -1.5 -3 -3 v 0 c 1 -51 0 0 0 0 v -45 h 0 c 0 -1.5 1.5 -3 3 -3 h 3 v -4.5 h -6 c -1.5 0 -3 -1.5 -3 -3 v -12 c 0 -1.5 1.5 -3 3 -3 h 8 v 0 l 0 0 z');
 
       // const threadArgumentShapePath = 'm 16 0 h 12 h 3 c 0.5 0 1 0.5 1 1 v 4 c 0 0.5 -0.5 1 -1 1 h -2 v 1.5 h 1 c 0.5 0 1 0.5 1 1 v 5.5 c 1 0 1 -0.5 2 -0.5 c 2 0 2 1 4 1 c 1 0 1 -0.5 2 -0.5 v 4 c -1 0 -1 0.5 -2 0.5 c -2 0 -2 -1 -4 -1 c -1 0 -1 0.5 -2 0.5 v 5.5 c 0 0.5 -0.5 1 -1 1 h -1 v 1.5 h 2 c 0.5 0 1 0.5 1 1 v 4 c 0 0.5 -0.5 1 -1 1 h -3 h -12 h -12 h -3 c -0.5 0 -1 -0.5 -1 -1 v -4 c 0 -0.5 0.5 -1 1 -1 h 2 v -1.5 h -1 c -0.5 0 -1 -0.5 -1 -1 v -15 c 0 -0.5 0.5 -1 1 -1 h 1 v -1.5 h -2 c -0.5 0 -1 -0.5 -1 -1 v -4 c 0 -0.5 0.5 -1 1 -1 h 3 z';
       const threadArgumentShapePath = 'm 16 0 h 12 h 2.5 c 0.75 0 1.5 0.75 1.5 1.5 v 4 c 0 0.75 -0.75 1.5 -1.5 1.5 h -3 v 2.25 h 1.5 c 0.75 0 1.5 0.75 1.5 1.5 v 3.25 c 1 0 1 -0.5 2 -0.5 c 2 0 2 1 4 1 c 1 0 1 -0.5 2 -0.5 v 4 c -1 0 -1 0.5 -2 0.5 c -2 0 -2 -1 -4 -1 c -1 0 -1 0.5 -2 0.5 v 3.25 c 0 0.75 -0.75 1.5 -1.5 1.5 h -1.5 v 2.25 h 3 c 0.75 0 1.5 0.75 1.5 1.5 v 4 c 0 0.75 -0.75 1.5 -1.5 1.5 h -2.5 h -12 h -12 h -2.5 c -0.75 0 -1.5 -0.75 -1.5 -1.5 v -4 c 0 -0.75 0.75 -1.5 1.5 -1.5 h 3 v -2.25 h -1.5 c -0.75 0 -1.5 -0.75 -1.5 -1.5 v -10.5 c 0 -0.75 0.75 -1.5 1.5 -1.5 h 1.5 v -2.25 h -3 c -0.75 0 -1.5 -0.75 -1.5 -1.5 v -4 c 0 -0.75 0.75 -1.5 1.5 -1.5 h 2.5 z';
@@ -1107,32 +1109,36 @@
 
             // Patches bug where reporter blocks with branches will move to the right as they get taller.
             // Copied from here: https://github.com/Dicuo/Iterators-Extension/blob/849b32e5b1566e2710cfbdffa00d24c1a1e4e94a/Iterators%20Extension.js#L503-L506
-            // div got it from jwklong. no clue why this works but lets just roll with it
+            // div got it from jwklong. no clue why this works but let's just roll with it
             if (hasASubstack) {
               padding += -edgeWidth + (5.5 * BlockSvg.GRID_UNIT);
             }
 
+            if (hasASubstack) {
+              padding += -3 * BlockSvg.GRID_UNIT;
+            }
+
             if (!hasASubstack) {
               // Width of overhang from nubs over edge of thread body
-              padding += edgeWidth / 16;
+              padding += 3 * (edgeWidth / 16);
             }
 
             return padding;
           },
 
-          // outputRightPadding(block) {
-          //   const hasASubstack = SoupThreadsUtil.blockContainsBranch(ScratchBlocks, block);
-          //   const edgeWidth = block.edgeShapeWidth_;
-          //   const height = edgeWidth * 2;
-          //   let padding = 0;
+          outputRightPadding(block) {
+            const hasASubstack = SoupThreadsUtil.blockContainsBranch(ScratchBlocks, block);
+            const edgeWidth = block.edgeShapeWidth_;
+            const height = edgeWidth * 2;
+            let padding = 0;
 
-          //   if (!hasASubstack) {
-          //     // Width of overhang from nubs over edge of thread body
-          //     padding += edgeWidth / 16;
-          //   }
+            if (!hasASubstack) {
+              // Width of overhang from nubs and thread over edge of thread body
+              padding += 10 * (edgeWidth / 16);
+            }
 
-          //   return padding;
-          // },
+            return padding;
+          },
         },
 
         wave: {
